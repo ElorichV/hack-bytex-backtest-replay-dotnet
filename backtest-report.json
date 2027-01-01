@@ -1,0 +1,278 @@
+{
+  "settings": {
+    "initialCash": 10000,
+    "slippageBps": 5,
+    "impactBps": 100,
+    "commissionBps": 10,
+    "fixedCommission": 0,
+    "maxVolumeFraction": 0.1,
+    "periodsPerYear": 365
+  },
+  "frames": [
+    {
+      "candle": {
+        "time": "2027-01-01T00:00:00+00:00",
+        "open": 100,
+        "high": 104,
+        "low": 98,
+        "close": 103,
+        "volume": 100
+      },
+      "cash": 10000,
+      "position": 0,
+      "equity": 10000,
+      "fills": [],
+      "pendingOrders": []
+    },
+    {
+      "candle": {
+        "time": "2027-01-02T00:00:00+00:00",
+        "open": 102,
+        "high": 108,
+        "low": 100,
+        "close": 107,
+        "volume": 10
+      },
+      "cash": 9897.744847,
+      "position": 1.0,
+      "equity": 10004.744847,
+      "fills": [
+        {
+          "orderId": "first-entry",
+          "side": "buy",
+          "quantity": 1.0,
+          "referencePrice": 102,
+          "price": 102.1530,
+          "commission": 0.102153
+        }
+      ],
+      "pendingOrders": [
+        {
+          "id": "first-entry",
+          "side": "buy",
+          "type": "market",
+          "price": null,
+          "remaining": 2.0,
+          "stopTriggered": false
+        }
+      ]
+    },
+    {
+      "candle": {
+        "time": "2027-01-03T00:00:00+00:00",
+        "open": 108,
+        "high": 111,
+        "low": 106,
+        "close": 110,
+        "volume": 50
+      },
+      "cash": 9681.3342526,
+      "position": 3.0,
+      "equity": 10011.3342526,
+      "fills": [
+        {
+          "orderId": "first-entry",
+          "side": "buy",
+          "quantity": 2.0,
+          "referencePrice": 108,
+          "price": 108.0972,
+          "commission": 0.2161944
+        }
+      ],
+      "pendingOrders": []
+    },
+    {
+      "candle": {
+        "time": "2027-01-04T00:00:00+00:00",
+        "open": 120,
+        "high": 124,
+        "low": 118,
+        "close": 121,
+        "volume": 90
+      },
+      "cash": 10040.674552600000000000000000,
+      "position": 0.0,
+      "equity": 10040.674552600000000000000000,
+      "fills": [
+        {
+          "orderId": "take-profit",
+          "side": "sell",
+          "quantity": 3.0,
+          "referencePrice": 120,
+          "price": 119.90000000000000000000000000,
+          "commission": 0.3597000000000000000000000
+        }
+      ],
+      "pendingOrders": []
+    },
+    {
+      "candle": {
+        "time": "2027-01-05T00:00:00+00:00",
+        "open": 116,
+        "high": 120,
+        "low": 113,
+        "close": 115,
+        "volume": 100
+      },
+      "cash": 9808.279990200000000000000000,
+      "position": 2.0,
+      "equity": 10038.279990200000000000000000,
+      "fills": [
+        {
+          "orderId": "second-entry",
+          "side": "buy",
+          "quantity": 2,
+          "referencePrice": 116,
+          "price": 116.0812,
+          "commission": 0.2321624
+        }
+      ],
+      "pendingOrders": []
+    },
+    {
+      "candle": {
+        "time": "2027-01-06T00:00:00+00:00",
+        "open": 111,
+        "high": 116,
+        "low": 107,
+        "close": 108,
+        "volume": 60
+      },
+      "cash": 9808.279990200000000000000000,
+      "position": 2.0,
+      "equity": 10024.279990200000000000000000,
+      "fills": [],
+      "pendingOrders": [
+        {
+          "id": "protective-stop",
+          "side": "sell",
+          "type": "stop",
+          "price": 105,
+          "remaining": 2,
+          "stopTriggered": false
+        }
+      ]
+    },
+    {
+      "candle": {
+        "time": "2027-01-07T00:00:00+00:00",
+        "open": 101,
+        "high": 104,
+        "low": 98,
+        "close": 100,
+        "volume": 0
+      },
+      "cash": 9808.279990200000000000000000,
+      "position": 2.0,
+      "equity": 10008.279990200000000000000000,
+      "fills": [],
+      "pendingOrders": [
+        {
+          "id": "protective-stop",
+          "side": "sell",
+          "type": "stop",
+          "price": 105,
+          "remaining": 2,
+          "stopTriggered": true
+        }
+      ]
+    },
+    {
+      "candle": {
+        "time": "2027-01-08T00:00:00+00:00",
+        "open": 90,
+        "high": 95,
+        "low": 88,
+        "close": 94,
+        "volume": 20
+      },
+      "cash": 9987.830260200000000000000000,
+      "position": 0.0,
+      "equity": 9987.830260200000000000000000,
+      "fills": [
+        {
+          "orderId": "protective-stop",
+          "side": "sell",
+          "quantity": 2.0,
+          "referencePrice": 90,
+          "price": 89.8650,
+          "commission": 0.17973
+        }
+      ],
+      "pendingOrders": []
+    },
+    {
+      "candle": {
+        "time": "2027-01-09T00:00:00+00:00",
+        "open": 93,
+        "high": 97,
+        "low": 92,
+        "close": 96,
+        "volume": 60
+      },
+      "cash": 9987.830260200000000000000000,
+      "position": 0.0,
+      "equity": 9987.830260200000000000000000,
+      "fills": [],
+      "pendingOrders": []
+    },
+    {
+      "candle": {
+        "time": "2027-01-10T00:00:00+00:00",
+        "open": 98,
+        "high": 104,
+        "low": 97,
+        "close": 103,
+        "volume": 100
+      },
+      "cash": 9987.830260200000000000000000,
+      "position": 0.0,
+      "equity": 9987.830260200000000000000000,
+      "fills": [],
+      "pendingOrders": []
+    },
+    {
+      "candle": {
+        "time": "2027-01-11T00:00:00+00:00",
+        "open": 105,
+        "high": 110,
+        "low": 102,
+        "close": 108,
+        "volume": 100
+      },
+      "cash": 9987.830260200000000000000000,
+      "position": 0.0,
+      "equity": 9987.830260200000000000000000,
+      "fills": [],
+      "pendingOrders": []
+    },
+    {
+      "candle": {
+        "time": "2027-01-12T00:00:00+00:00",
+        "open": 109,
+        "high": 115,
+        "low": 106,
+        "close": 113,
+        "volume": 100
+      },
+      "cash": 9987.830260200000000000000000,
+      "position": 0.0,
+      "equity": 9987.830260200000000000000000,
+      "fills": [],
+      "pendingOrders": []
+    }
+  ],
+  "closedTradePnls": [
+    40.67455260000000000000000000,
+    -52.8442924
+  ],
+  "metrics": {
+    "finalEquity": 9987.830260200000000000000000,
+    "netPnL": -12.169739800000000000000000,
+    "totalReturn": -0.001216973980000000000000,
+    "sharpeRatio": -1.5106466020110858,
+    "maxDrawdown": 0.0052630221329418691749501173,
+    "winRate": 0.5,
+    "totalTrades": 2
+  }
+}

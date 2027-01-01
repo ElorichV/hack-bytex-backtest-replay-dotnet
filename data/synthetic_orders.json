@@ -1,0 +1,6 @@
+[
+  { "id": "first-entry", "time": "2027-01-02T00:00:00Z", "side": "buy", "type": "market", "quantity": 3 },
+  { "id": "take-profit", "time": "2027-01-04T00:00:00Z", "side": "sell", "type": "limit", "quantity": 3, "price": 115 },
+  { "id": "second-entry", "time": "2027-01-05T00:00:00Z", "side": "buy", "type": "market", "quantity": 2 },
+  { "id": "protective-stop", "time": "2027-01-06T00:00:00Z", "side": "sell", "type": "stop", "quantity": 2, "price": 105 }
+]
